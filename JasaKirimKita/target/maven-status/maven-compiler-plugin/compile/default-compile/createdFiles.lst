@@ -1,0 +1,9 @@
+com\mycompany\jasakirimkita\JasaKirimKita.class
+com\mycompany\jasakirimkita\KirimEkspres.class
+com\mycompany\jasakirimkita\KirimRegular.class
+com\mycompany\jasakirimkita\KirimSameDay.class
+com\mycompany\jasakirimkita\ListPengiriman.class
+com\mycompany\jasakirimkita\PaketKiriman.class
+com\mycompany\jasakirimkita\DataKirimTidakValidException.class
+com\mycompany\jasakirimkita\DiskonOngkir.class
+com\mycompany\jasakirimkita\Pengirim.class
